@@ -60,13 +60,12 @@
 
 ### 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SOWMIYASIVAKUMAR-S&show_icons=true&theme=tokyonight&hide_border=true" />
-</p>
+- 💻 Public repositories: 3
+- 🚀 Portfolio website: Published
+- 🐍 Python practice: In progress
+- 📈 Always learning and contributing!
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOWMIYASIVAKUMAR-S&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+
 
 ---
 
